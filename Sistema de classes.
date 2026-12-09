@@ -1,0 +1,36 @@
+# class Pessoa:
+#     def __init__(self, nome, endereco, idade):
+
+#         self.nome = nome
+#         self.endereco = endereco
+#         self.idade = idade
+
+#     def descrever(self):
+#         return f"{self.nome} {self.endereco} {self.idade}"
+
+#     def alterar(self, novo_endereco):
+#         self.endereco = input("Digite o novo endereço: ")
+
+# minha_pessoa = Pessoa("João Henrique", "Brasil", 19)
+# print (minha_pessoa.descrever())
+
+# minha_pessoa.alterar("Argentina")
+# print (minha_pessoa.descrever())
+
+# class Aluno:
+#     def __init__(self, nome, matricula, curso):
+#         self.nome = nome
+#         self.matricula = matricula
+#         self.curso = curso
+
+#     def consultar(self):
+#         return f"{self.nome} {self.matricula} {self.curso}"
+
+#     def alterar_curso(self):
+#         self.curso = input ("Digite o novo curso: ")
+
+# alunoA = Aluno("João", 987, "pesquisa avançada")
+# print (alunoA.consultar())
+
+# alunoA.alterar_curso()
+# print(alunoA.consultar())
